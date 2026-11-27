@@ -13,7 +13,9 @@
 - 数据：**1627 颗恒星 + 88 星座 + 110 梅西耶天体 + 银河五层轮廓 + 二十八宿/三垣** 全部保留；天文解算沿用 `astronomy-engine`（MIT）。
 - 功能：全屏星图、图层开关、点星详情、搜索、星轨延时、出生那天的星空、分享卡。
 
-> **状态**：源码与 `build/mp-alipay` 产物均已编译通过；1.0.0 / 1.0.1 / 1.0.2 已通过 HBuilderX CLI 上传至支付宝开放平台。真机 Canvas/传感器表现仍需在支付宝端验证，姿态系数见 `lib/orientation.js` 的 `SENSOR_TUNE`。
+> **状态**：源码与 `build/mp-alipay` 产物均已编译通过；1.0.0 / 1.0.1 / 1.0.2 / 1.0.3 已通过 HBuilderX CLI 上传至支付宝开放平台（1.0.3 日志：`上传项目到支付宝平台成功`）。真机 Canvas/传感器表现仍需在支付宝端验证，姿态系数见 `lib/orientation.js` 的 `SENSOR_TUNE`。
+>
+> **H5**：已补 `index.html` 与 `package.json`，`cli launch web --compile true` 可完成 H5 编译；Linux CLI 会在编译后自动停掉 dev server，`publish h5` 需要 DCloud 登录，因此本环境用编译后的真实 ACSS 做静态截图验证布局。底部按钮曾因 `.chips` 继承 uni-app x 默认的 `flex-direction: column` 而竖排，已改为 `row` 并在 1.0.3 中修复。
 
 ---
 
