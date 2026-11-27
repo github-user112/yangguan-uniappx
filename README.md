@@ -1,12 +1,19 @@
+<p align="center">
+  <img src="logo.png" alt="仰观 logo" width="120">
+</p>
+
 # 仰观 · 实时星图（uni-app x 支付宝小程序版）
+
+> 举起手机，看见头顶真实的星空 —— 恒星、星座、日月行星、银河与二十八宿，随设备姿态实时对齐。
 
 把 `https://github.com/github-user112/yangguan`（原小米浏览器 Vibe Coding 大赛参赛作品：纯前端静态星图）**原生移植为 uni-app x 项目**，目标平台是**支付宝小程序**。
 
-- 框架：**uni-app x 蒸汽模式**（`.uvue` + Vue3 + TS/JS），官方从 **HBuilderX 5.31+** 起支持编译支付宝小程序。
-- 后端：**无**。原项目零联网请求、零账号，移植后依旧不需要 uniCloud / 域名 / 服务器；发布小程序本身不收费，但需支付宝开放平台实名、主体与审核（见下）。
-- 数据：原项目的 **1627 颗恒星 + 88 星座 + 110 梅西耶天体 + 银河五层轮廓 + 二十八宿/三垣** 全部保留，`lib/skydata.js` 直接由原 `data/bundle.js` 转成 ESM。天文解算沿用 `astronomy-engine`（MIT）。
+- 框架：**uni-app x**（`.uvue` + Vue3 + TS/JS），HBuilderX 5.31+ 支持编译支付宝小程序；本项目用 5.34 编译成功。
+- 后端：**无**。零联网请求、零账号，不需要 uniCloud / 域名 / 服务器。
+- 数据：**1627 颗恒星 + 88 星座 + 110 梅西耶天体 + 银河五层轮廓 + 二十八宿/三垣** 全部保留；天文解算沿用 `astronomy-engine`（MIT）。
+- 功能：全屏星图、图层开关、点星详情、搜索、星轨延时、出生那天的星空、分享卡。
 
-> **状态说明（重要）**：本机没有 HBuilderX / 支付宝开发者工具，**未编译、未真机运行**。生成的源码已完成静态语法检查（所有 `lib/*.js` 通过 `node --input-type=module --check`），但 `.uvue` 编译、Canvas 真机表现、传感器系数都必须在你的 HBuilderX + 支付宝开发者工具里验证。不要直接当「已验证可上线」使用。
+> **状态**：源码与 `build/mp-alipay` 产物均已编译通过；1.0.0 / 1.0.1 / 1.0.2 已通过 HBuilderX CLI 上传至支付宝开放平台。真机 Canvas/传感器表现仍需在支付宝端验证，姿态系数见 `lib/orientation.js` 的 `SENSOR_TUNE`。
 
 ---
 
