@@ -1,0 +1,20 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarFrontColor": "white",
+    "titleBarColor": "#04060d",
+    "backgroundColor": "#04060d"
+  },
+  "requiredPrivateInfos": [
+    "getLocation"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于按你所在的位置计算真实的星空"
+    }
+  },
+  "subPackageBuildType": "shared",
+  "usingComponents": {}
+}

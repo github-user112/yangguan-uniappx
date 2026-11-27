@@ -1,0 +1,9 @@
+{
+  "defaultTitle": "仰观 · 实时星图",
+  "navigationBarFrontColor": "white",
+  "pullRefresh": false,
+  "titleBarColor": "#04060d",
+  "backgroundColor": "#04060d",
+  "styleIsolation": "shared",
+  "usingComponents": {}
+}
