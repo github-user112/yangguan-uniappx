@@ -1,0 +1,9 @@
+{
+  "name": "yangguan-uniappx",
+  "version": "1.0.0",
+  "description": "仰观 · 实时星图（uni-app x 支付宝小程序版）",
+  "private": true,
+  "scripts": {
+    "build:h5": "vite build"
+  }
+}

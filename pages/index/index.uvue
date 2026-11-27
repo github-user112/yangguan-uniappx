@@ -435,7 +435,11 @@
     z-index: 20;
   }
   .panel { top: 70px; bottom: calc(60px + var(--uni-safe-area-inset-bottom, 0px)); overflow: scroll; }
-  .chips { justify-content: center; }
+  .chips {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
   .layer-row {
     width: 100%;
     margin-bottom: 6px;
